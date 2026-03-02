@@ -7,12 +7,15 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    
-      <div>
-       
+    <div>
+      <h1>Lab 2 - Custom Hooks</h1>
+      {/* <PaginationDemo/>
+      <DebounceSearchDemo/> */}
       </div>
       
   )
 }
+  
+
 
 export default App

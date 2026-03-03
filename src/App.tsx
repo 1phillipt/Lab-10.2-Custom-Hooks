@@ -2,17 +2,15 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
+import Pagination from './components/Pagination'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <div>
       <h1>Lab 2 - Custom Hooks</h1>
-      {/* <PaginationDemo/>
-      <DebounceSearchDemo/> */}
+      <Pagination/>
       </div>
-      
   )
 }
   
